@@ -1,0 +1,33 @@
+# --- Bioinformatics Data Files ---
+# Ignore raw and intermediate data files
+*.sra
+*.fastq
+*.bam
+*.bai
+*.fa
+*.fai
+*.dict
+*.idx
+
+# Ignore entire data directories from SRA-Toolkit
+SRR*/
+
+# --- QC Reports ---
+# We will keep the final MultiQC report, but ignore the rest
+01_qc/SRR*
+01_qc/trimmed_qc/SRR*
+01_qc/multiqc_data/
+
+# --- SnpEff ---
+# Ignore the large downloaded database and other outputs
+snpEff_genes.txt
+snpEff/data/
+
+# --- System Files ---
+# Ignore system-specific files
+.DS_Store
+*.vcf.gz
+*.tbi
+*.tsv
+*.dedup_metrics.txt
+*.vcf.gz.stats
